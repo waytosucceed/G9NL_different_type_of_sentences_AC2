@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which of the following is an imperative sentence?",
+    "options": [
+      "Did you hear the branches snapping in the distance?",
+      "Let’s stay together and keep moving forward.",
+      "The cold night stretched on without end.",
+      "What a terrifying night this has become!"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which of the following best explains why the sentence “Can anything be done to stop this madness?” is an <b>interrogative sentence</b>?",
+    "options": [
+      "It begins with a helping verb and seeks an answer or clarification.",
+      "It gives a command using a question format.",
+      "It ends with an exclamation mark and expresses frustration.",
+      "It states a fact in an indirect tone."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Why would a writer choose an exclamatory sentence instead of a declarative one?",
+    "options": [
+      "To challenge the reader with a question",
+      "To state facts more clearly and directly",
+      "To emphasise strong emotions or a dramatic shift in tone",
+      "To subtly suggest alternative meanings or irony"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which of the following sentences is <b>NOT identified correctly</b>?<ol style='text-align:start'><li>“I suppose we’ll have to wait here all night.” – Interrogative</li><li>“Run for your life.” – Imperative</li><li>“Will they reach us in time?” – Interrogative</li><li>“Help!” – Exclamatory</li></ol>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "All are correct"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "What is the primary function of an imperative sentence?",
+    "options": [
+      "To reveal thoughts and motivations",
+      "To express uncertainty or doubt",
+      "To instruct, command, or urge some action",
+      "To indicate a change in time"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "What is the primary function of a declarative sentence?",
+    "options": [
+      "To request an action or issue a command",
+      "To question a statement or ask for clarification",
+      "To convey information, make a statement, or express an idea",
+      "To express intense emotion or sudden reaction"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Which transformation correctly <b>converts the declarative sentence</b> “The storm is approaching rapidly.” <b>into an interrogative sentence</b>?",
+    "options": [
+      "The storm is approaching rapidly!",
+      "Is the storm approaching rapidly?",
+      "Approaching rapidly, the storm is.",
+      "Let the storm approach rapidly."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which punctuation mark most reliably indicates that a sentence is exclamatory rather than declarative?",
+    "options": [
+      "Colon (:)",
+      "Period (.)",
+      "Question Mark (?)",
+      "Exclamation Mark (!)"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which sentence reflects an interrogative tone while still appearing similar to a declarative sentence?",
+    "options": [
+      "They should return by dawn.",
+      "You think they’ll return by dawn?",
+      "Return by dawn or we’ll leave without you.",
+      "They returned by dawn, didn’t they!"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which of the following best describes a key feature of declarative sentences?",
+    "options": [
+      "They begin with a verb and often omit the subject.",
+      "They always include a modal auxiliary verb and end in an exclamation mark.",
+      "They state information and end with a period.",
+      "They begin with question words and are followed by rising intonation."
+    ],
+    "correct": 2
+  }
+]
